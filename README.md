@@ -1,6 +1,6 @@
 ## Hi, I'm Adam
 
-I'm a web application engineer and writer based in Chicago. I build interactive web apps, creative software, and publishing tools — mostly with **TypeScript**, **React**, and **Next.js**.
+I'm a web application engineer and writer based in St. Louis. I build interactive web apps, creative software, and publishing tools — mostly with **TypeScript**, **React**, and **Next.js**.
 
 ### What I'm Building
 
